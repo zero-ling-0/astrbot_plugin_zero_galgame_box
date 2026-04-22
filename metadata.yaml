@@ -3,4 +3,4 @@ display_name: Galgame百宝盒
 desc: 结合了VNDB、TouchGal、AnimeTrace、Steam的API，不但能够提供全面、细节的Galgame帮助信息，还能提供随机作品、资源下载、角色识别、Gal拼图等功能。
 version: v1.10.1
 author: PyuraMazo
-repo: https://github.com/PyuraMazo/astrbot_plugin_galgame_box
+repo: https://github.com/zero-ling-0/astrbot_plugin_zero_galgame_box
